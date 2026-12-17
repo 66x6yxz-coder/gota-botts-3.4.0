@@ -1,0 +1,21 @@
+{
+  "name": "gota-bots",
+  "version": "3.4.0",
+  "description": "Gota.io mouse-following bots — live-verified 7A/7B/e2/7d handshake, realm-bridged WS-hook userscript, proxy pool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node lib/crypto.js selftest",
+    "demo": "node server.js demo"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^7.0.0",
+    "socks-proxy-agent": "^8.0.5",
+    "ws": "^8.23.3"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
